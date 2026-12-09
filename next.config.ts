@@ -19,6 +19,9 @@ const nextConfig: NextConfig = {
     } : false,
   },
   experimental: {
+    // Avisa a los agentes de código cuando la versión instalada de Next.js
+    // tiene un aviso de seguridad publicado, para que propongan la actualización.
+    agentUpgrade: "security",
     // Optimizar bundle size
     optimizePackageImports: ['@headlessui/react', 'framer-motion', 'react-icons']
   }
